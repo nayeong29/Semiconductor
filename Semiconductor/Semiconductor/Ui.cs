@@ -16,7 +16,7 @@ public class Ui
 {
     public static void Main(string[] args)
     {
-        string path = "C:\\Users\\itfarm\\Desktop\\NY\\content.txt";
+        string path = args.Length > 0 ? args[0] : "content.txt"; // inspection result file
         Ui ui = new Ui();
         
         Lot lot = ui.LotParse(path);
